@@ -1,0 +1,69 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Polynomial Linked List Lab</title>
+    <link rel="stylesheet" href="./styles.css" />
+  </head>
+  <body>
+    <main class="shell">
+      <header class="topbar">
+        <div>
+          <p class="eyebrow">DATA STRUCTURES LAB</p>
+          <h1>Polynomial <span>Linked List</span></h1>
+        </div>
+        <div class="status" id="status"><i></i><span>Syncing C source</span></div>
+      </header>
+
+      <section class="workspace">
+        <aside class="panel editor-panel">
+          <div class="panel-heading">
+            <div>
+              <p class="step">01 / INPUT</p>
+              <h2>Polynomials</h2>
+            </div>
+            <button class="icon-button" id="resetButton" title="Reset to defaults" aria-label="Reset to defaults">↻</button>
+          </div>
+
+          <div id="polynomialList"></div>
+          <button class="add-polynomial-button" id="addPolynomialButton">+ Add polynomial</button>
+
+          <p class="input-error" id="inputError" role="alert"></p>
+          <button class="primary-button" id="calculateButton">Add &amp; Multiply All <span>→</span></button>
+        </aside>
+
+        <section class="results">
+          <article class="panel operation-card">
+            <div class="operation-name"><span class="operation-symbol">+</span><div><p>ADDITION</p><h3>Sum of all polynomials</h3></div></div>
+            <div class="expression" id="sumExpression">—</div>
+            <div class="evaluation"><span>At x = <b>2</b></span><strong id="sumValue">—</strong></div>
+          </article>
+
+          <article class="panel operation-card">
+            <div class="operation-name"><span class="operation-symbol multiply">×</span><div><p>MULTIPLICATION</p><h3>Product of all polynomials</h3></div></div>
+            <div class="expression" id="productExpression">—</div>
+            <div class="evaluation"><span>At x = <b>2</b></span><strong id="productValue">—</strong></div>
+          </article>
+
+          <article class="panel metric-card">
+            <p>NODE DETAILS</p>
+            <div class="metrics">
+              <div><strong id="polynomialCount">—</strong><span>Polynomials</span></div>
+              <div><strong id="termCount">—</strong><span>Total terms</span></div>
+            </div>
+          </article>
+        </section>
+      </section>
+
+      <section class="panel console-card">
+        <div class="console-heading">
+          <div><p class="step">02 / EXECUTION</p><h2>C Program Output</h2></div>
+          <button class="text-button" id="copyButton">Copy output</button>
+        </div>
+        <pre id="consoleOutput">Waiting for polynomial.c...</pre>
+      </section>
+    </main>
+    <script src="./app.js"></script>
+  </body>
+</html>
